@@ -1,0 +1,69 @@
+表2: 重回帰分析の結果(クロスセクション, 2019年) の複製
+原論文: TENG (2023)『統計』2023年4月号, 表2, p.76
+
+
+Call:
+lm(formula = crime_rate ~ welfare_pct + gini + gdp_growth + pop_density + 
+    hs_advance + unemp_rate + income_pc, data = cross)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-2.24374 -0.86327 -0.09823  0.83399  2.00092 
+
+Coefficients:
+              Estimate Std. Error t value Pr(>|t|)    
+(Intercept) -6.1969585  4.0901933  -1.515 0.138028    
+welfare_pct -0.0073480  0.0400449  -0.183 0.855387    
+gini         9.3335293 10.6930923   0.873 0.388224    
+gdp_growth   0.0508499  0.1384894   0.367 0.715525    
+pop_density  0.0002941  0.0002560   1.149 0.257704    
+hs_advance   0.1315494  0.0355975   3.695 0.000689 ***
+unemp_rate   0.5411080  0.5954501   0.909 0.369216    
+income_pc    0.0001069  0.0006569   0.163 0.871578    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 1.162 on 38 degrees of freedom
+  (1 個の観測値が欠損のため削除されました)
+Multiple R-squared:  0.5256,	Adjusted R-squared:  0.4382 
+F-statistic: 6.014 on 7 and 38 DF,  p-value: 9.292e-05
+
+
+
+Call:
+lm(formula = theft_rate ~ welfare_pct + gini + gdp_growth + pop_density + 
+    hs_advance + unemp_rate + income_pc, data = cross)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-1.6887 -0.6632 -0.0255  0.6782  1.7793 
+
+Coefficients:
+              Estimate Std. Error t value Pr(>|t|)   
+(Intercept) -4.492e+00  3.161e+00  -1.421  0.16352   
+welfare_pct -1.261e-02  3.095e-02  -0.407  0.68609   
+gini         7.762e+00  8.265e+00   0.939  0.35358   
+gdp_growth   6.100e-02  1.070e-01   0.570  0.57214   
+pop_density  2.964e-04  1.978e-04   1.498  0.14234   
+hs_advance   9.187e-02  2.751e-02   3.339  0.00189 **
+unemp_rate   5.105e-01  4.602e-01   1.109  0.27426   
+income_pc   -5.738e-05  5.077e-04  -0.113  0.91061   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.8985 on 38 degrees of freedom
+  (1 個の観測値が欠損のため削除されました)
+Multiple R-squared:  0.5024,	Adjusted R-squared:  0.4108 
+F-statistic: 5.482 on 7 and 38 DF,  p-value: 0.0002077
+
+
+照合用サマリー:
+    variable crime_coef crime_se theft_coef theft_se
+ (Intercept)    -6.1970   4.0902    -4.4918   3.1613
+ welfare_pct    -0.0073   0.0400    -0.0126   0.0310
+        gini     9.3335  10.6931     7.7619   8.2647
+  gdp_growth     0.0508   0.1385     0.0610   0.1070
+ pop_density     0.0003   0.0003     0.0003   0.0002
+  hs_advance     0.1315   0.0356     0.0919   0.0275
+  unemp_rate     0.5411   0.5955     0.5105   0.4602
+   income_pc     0.0001   0.0007    -0.0001   0.0005
